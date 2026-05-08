@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Singizwa Butera Herve | Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#0f172a,#2563eb);
+      color:white;
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:1.2rem;
+    }
+
+    nav{
+      background:#111827;
+      padding:15px;
+      text-align:center;
+      position:sticky;
+      top:0;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#60a5fa;
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    .title{
+      font-size:2rem;
+      margin-bottom:25px;
+      color:#2563eb;
+      border-left:5px solid #2563eb;
+      padding-left:10px;
+    }
+
+    .about-box,
+    .skill-card,
+    .project-card,
+    .contact-box{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      margin-top:20px;
+    }
+
+    .skills-container,
+    .projects-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .skill-card h3,
+    .project-card h3{
+      color:#1d4ed8;
+      margin-bottom:10px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 25px;
+      background:#2563eb;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1d4ed8;
+    }
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.2rem;
+      }
+
+      nav a{
+        display:block;
+        margin:10px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Singizwa Butera Herve</h1>
+    <p>
+      Embedded Systems Developer | Hardware Technician | CAD Designer
+    </p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="about-box">
+      <p>
+        Hello! My name is <strong>Singizwa Butera Herve</strong>.
+        I am passionate about technology, innovation, engineering,
+        and problem-solving. I specialize in embedded systems,
+        computer refurbishment, hardware maintenance, and 3D
+        mechanical design using SolidWorks.
+
+        I enjoy creating smart solutions by combining hardware and
+        software technologies to solve real-world problems. I am
+        always ready to learn new technologies and improve my
+        technical skills.
+      </p>
+
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="title">My Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-card">
+        <h3>Computer Refurbishment</h3>
+        <p>
+          Installing operating systems, troubleshooting hardware
+          issues, upgrading RAM and storage devices, and improving
+          overall computer performance.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Embedded Firmware</h3>
+        <p>
+          Programming microcontrollers such as Arduino using C/C++
+          to create automation systems and smart embedded projects.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Embedded Hardware</h3>
+        <p>
+          Designing and connecting electronic components such as
+          sensors, relays, LCD displays, motors, and actuators in
+          embedded systems.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h3>SolidWorks</h3>
+        <p>
+          Creating 3D models, engineering drawings, and mechanical
+          designs using SolidWorks CAD software.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Business Model Canvas</h3>
+        <p>
+          Developing business ideas, identifying customer segments,
+          value propositions, and planning business strategies for
+          innovative projects.
+        </p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Web Development</h3>
+        <p>
+          Building responsive and modern websites using HTML, CSS,
+          and JavaScript.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="title">Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+        <h3>Smart Greenhouse System</h3>
+        <p>
+          Designed an embedded system that monitors humidity and
+          automatically controls fans and water pumps to improve
+          greenhouse farming.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Automatic Fan Controller</h3>
+        <p>
+          Developed a temperature-controlled fan system using
+          sensors, relay modules, and LCD display technology.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Computer Repair and Upgrade</h3>
+        <p>
+          Refurbished old computers by replacing damaged hardware
+          components and optimizing software performance.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>3D Mechanical Design</h3>
+        <p>
+          Designed mechanical components and engineering models
+          using SolidWorks software.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="title">Contact Information</h2>
+
+    <div class="contact-box">
+      <p><strong>Full Name:</strong> Singizwa Butera Herve</p>
+
+      <p><strong>Email:</strong> holidayherve@gmail.com</p>
+
+      <p><strong>Phone Number:</strong> +250735120566</p>
+
+      <p><strong>Location:</strong> Kigali, Rwanda</p>
+
+      <p><strong>Languages:</strong> English, Kinyarwanda</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      © 2026 Singizwa Butera Herve | All Rights Reserved
+    </p>
+  </footer>
+
+</body>
+</html>
